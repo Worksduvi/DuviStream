@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Copy of Duvi Stream OS",
+  "description": "A Netflix-style cinematic video library with advanced player error handling, creator tools, and an AI media concierge.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
